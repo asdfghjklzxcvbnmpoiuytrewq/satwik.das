@@ -1,0 +1,141 @@
+================================================================================
+                        SATWIK DAS — PORTFOLIO LICENSE
+                          All Rights Reserved © 2026
+================================================================================
+
+OWNER:        Satwik Das
+EMAIL:        satwikdas70@gmail.com
+ARTSTATION:   forminatorlab.artstation.com
+LOCATION:     Bhubaneswar, Odisha, India
+EFFECTIVE:    May 28, 2026
+
+================================================================================
+                              TERMS & CONDITIONS
+================================================================================
+
+1. OWNERSHIP
+   ----------
+   All content contained within this portfolio — including but not limited to
+   3D models, character designs, environment art, hard surface models, 2D
+   illustrations, VFX compositions, animations, renders, textures, short film
+   footage, video recordings, written content, and the portfolio website code —
+   is the sole and exclusive intellectual property of Satwik Das ("the Owner").
+
+2. PERMITTED USES
+   ---------------
+   The following are explicitly permitted WITHOUT prior written consent:
+
+   ✔  Viewing this portfolio for personal, academic, or professional evaluation
+   ✔  Sharing the portfolio URL (https://satwikdas.github.io) for reference
+   ✔  Printing or saving a copy for private review (e.g. university admissions,
+      studio recruitment, client assessment)
+   ✔  Citing or referencing this work in academic or professional contexts,
+      with full attribution to Satwik Das
+
+3. PROHIBITED USES
+   ----------------
+   The following are strictly PROHIBITED without explicit written permission
+   from the Owner:
+
+   ✘  Reproducing, copying, or duplicating any artwork, render, model,
+      animation, or video in any medium or format
+   ✘  Redistributing, republishing, or hosting this portfolio or any part
+      of it on any platform or website
+   ✘  Using any artwork, model, texture, or animation for commercial purposes
+   ✘  Incorporating any work from this portfolio into your own projects,
+      games, films, advertisements, or products
+   ✘  Claiming ownership of, or presenting any work herein as your own
+   ✘  Modifying, remixing, or creating derivative works based on any content
+   ✘  Training AI or machine learning models on any content in this portfolio
+   ✘  Selling, licensing, or sublicensing any content to third parties
+
+4. ARTWORK & CREATIVE WORKS
+   -------------------------
+   Each artwork, 3D model, environment, character, and animation in this
+   portfolio represents original creative work produced by Satwik Das during
+   his studies and professional practice. These works are protected under
+   Indian copyright law and applicable international copyright treaties
+   including the Berne Convention and WIPO Copyright Treaty.
+
+   Projects include:
+   - Street-Style Character (Maya · Substance 3D · Arnold)
+   - Night Fishing Village Environment (Maya · Arnold)
+   - Tactical Combat Vehicle (Maya · Arnold · Substance 3D)
+   - PIHU — Animated Short Film (Animate CC · Photoshop · Premiere Pro)
+   - Characters & Props — 2D Illustration (Photoshop)
+   - Decorative Still Life Lighting Study (Maya · Arnold)
+   - Skeleton Warrior & Robot — Game Characters (Maya · PBR)
+   - Fantasy Dagger Hard Surface (Maya · V-Ray · Substance Painter)
+
+5. FILM & VIDEO
+   ------------
+   The animated short film "PIHU", nominated at the Aesthetics Youth Film
+   Festival 2024–25 (Mumbai), is a collaborative production under ZICA/ZIMA
+   Bhubaneswar. All rights for Satwik Das's individual contributions within
+   that project are retained by Satwik Das. The full film rights are shared
+   among the credited production team.
+
+6. PORTFOLIO WEBSITE CODE
+   -----------------------
+   The HTML, CSS, JavaScript, and Three.js implementation of this portfolio
+   website was created for the exclusive use of Satwik Das. The code structure,
+   design system, animations, and visual presentation are proprietary and may
+   not be reused, resold, or redistributed in any form.
+
+7. ATTRIBUTION REQUIREMENT
+   ------------------------
+   Any permitted reference to works in this portfolio must include clear and
+   visible attribution:
+
+   "Artwork by Satwik Das — forminatorlab.artstation.com"
+
+8. ACADEMIC & INSTITUTIONAL USE
+   ------------------------------
+   Universities, colleges, and educational institutions are granted permission
+   to view and evaluate this portfolio solely for the purpose of admissions,
+   scholarship assessment, or academic review. No reproduction or distribution
+   within institutional systems is permitted without written consent.
+
+9. COMMERCIAL LICENSING
+   ---------------------
+   If you wish to license any artwork, model, animation, or design from this
+   portfolio for commercial use, please contact the Owner directly:
+
+   Email:   satwikdas70@gmail.com
+   Phone:   +91 7682855627
+
+   Commercial licensing terms will be negotiated on a case-by-case basis.
+
+10. DMCA & TAKEDOWN POLICY
+    -----------------------
+    Satwik Das reserves the right to issue DMCA takedown notices against any
+    individual, organization, or platform that reproduces, hosts, or distributes
+    any content from this portfolio without written authorization.
+
+11. DISCLAIMER
+    ----------
+    This portfolio is provided "as is" for viewing and evaluation purposes only.
+    The Owner makes no warranties regarding the fitness of any content for any
+    particular purpose beyond portfolio presentation.
+
+12. GOVERNING LAW
+    -------------
+    This license is governed by the laws of India. Any disputes arising from
+    the use or misuse of this portfolio shall be subject to the jurisdiction
+    of courts in Bhubaneswar, Odisha, India.
+
+================================================================================
+                              CONTACT THE OWNER
+================================================================================
+
+   Satwik Das
+   Email     :  satwikdas70@gmail.com
+   Phone     :  +91 7682855627
+   ArtStation:  https://forminatorlab.artstation.com
+   Portfolio :  https://satwikdas.github.io
+   Location  :  Bhubaneswar, Odisha, India
+
+================================================================================
+          © 2026 Satwik Das. All Rights Reserved. No part of this
+        portfolio may be reproduced without prior written permission.
+================================================================================
